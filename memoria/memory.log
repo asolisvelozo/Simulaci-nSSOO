@@ -1,0 +1,25 @@
+[INFO] 00:50:07:113 LOGGER_MEMORY/(6478:6478): Este es el puerto: 8002
+[INFO] 00:50:07:115 LOGGER_MEMORY/(6478:6478): SERVER: Servidor de Memoria iniciado
+[INFO] 00:50:44:874 LOGGER_MEMORY/(6478:6478): Se conecto un cliente: Nuevo cliente conectado!
+[INFO] 00:50:44:877 LOGGER_MEMORY/(6478:6478): Me llego el mensaje: ¿Hay espacio para un proceso? RESPONDA si o no
+[INFO] 00:52:33:377 LOGGER_MEMORY/(7887:7887): Este es el puerto: 8002
+[INFO] 00:52:33:379 LOGGER_MEMORY/(7887:7887): SERVER: Servidor de Memoria iniciado
+[INFO] 00:52:37:769 LOGGER_MEMORY/(7887:7887): Se conecto un cliente: Nuevo cliente conectado!
+[INFO] 00:52:37:772 LOGGER_MEMORY/(7887:7887): Me llego el mensaje: ¿Hay espacio para un proceso? RESPONDA si o no
+[ERROR] 00:53:07:328 LOGGER_MEMORY/(7887:7887): Cliente desconectado
+[INFO] 00:53:40:498 LOGGER_MEMORY/(8676:8676): Este es el puerto: 8002
+[INFO] 00:53:40:503 LOGGER_MEMORY/(8676:8676): SERVER: Servidor de Memoria iniciado
+[INFO] 00:55:31:497 LOGGER_MEMORY/(8676:8676): Se conecto un cliente: Nuevo cliente conectado!
+[INFO] 00:55:31:501 LOGGER_MEMORY/(8676:8676): Me llego el mensaje: ¿Hay espacio para un proceso? RESPONDA si o no
+[ERROR] 00:56:26:991 LOGGER_MEMORY/(8676:8676): Cliente desconectado
+[INFO] 01:23:51:320 LOGGER_MEMORY/(4549:4549): Este es el puerto: 8002
+[INFO] 01:23:51:322 LOGGER_MEMORY/(4549:4549): SERVER: Servidor de Memoria iniciado
+[INFO] 01:58:51:976 LOGGER_MEMORY/(7213:7213): Este es el puerto: 8002
+[INFO] 01:58:51:979 LOGGER_MEMORY/(7213:7213): SERVER: Servidor de Memoria iniciado
+[INFO] 22:34:30:032 LOGGER_MEMORY/(3881:3881): Este es el puerto: 8002
+[INFO] 22:34:30:036 LOGGER_MEMORY/(3881:3881): SERVER: Servidor de Memoria iniciado
+[INFO] 17:27:11:312 LOGGER_MEMORY/(3344:3344): Este es el puerto: 8002
+[INFO] 17:27:11:315 LOGGER_MEMORY/(3344:3344): SERVER: Servidor de Memoria iniciado
+[INFO] 17:27:26:412 LOGGER_MEMORY/(3344:3344): Se conecto un cliente: Nuevo cliente conectado!
+[INFO] 17:27:26:413 LOGGER_MEMORY/(3344:3344): Me llego el mensaje: ¿Hay espacio para un proceso? RESPONDA si o no
+[ERROR] 17:28:09:636 LOGGER_MEMORY/(3344:3344): Cliente desconectado

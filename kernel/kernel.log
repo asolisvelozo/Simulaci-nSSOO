@@ -1,0 +1,73 @@
+[INFO] 00:41:58:396 LOGGER_KERNEL/(5363:5363): El planificador de largo plazo está frenado
+
+[INFO] 00:41:58:397 LOGGER_KERNEL/(5363:5363): Presione ENTER para iniciar
+[INFO] 00:49:39:786 LOGGER_KERNEL/(6188:6188): El planificador de largo plazo está frenado
+
+[INFO] 00:49:39:788 LOGGER_KERNEL/(6188:6188): Presione ENTER para iniciar
+[INFO] 00:50:44:876 LOGGER_KERNEL/(6188:6188): Conectado a memoria
+[INFO] 00:50:44:876 LOGGER_KERNEL/(6188:6188): Arranca el planificador
+[INFO] 00:50:44:876 LOGGER_KERNEL/(6188:6188): La cola está vacia, agregamos el proceso a la cola
+[INFO] 00:50:44:876 LOGGER_KERNEL/(6188:6188): LLegó el siguiente proceso: 0 0
+[INFO] 00:50:44:877 LOGGER_KERNEL/(6188:6188): Enviando solicitud a la memoria...
+[INFO] 00:52:07:986 LOGGER_KERNEL/(7597:7597): El planificador de largo plazo está frenado
+
+[INFO] 00:52:07:988 LOGGER_KERNEL/(7597:7597): Presione ENTER para iniciar
+[INFO] 00:52:37:769 LOGGER_KERNEL/(7597:7597): Conectado a memoria
+[INFO] 00:52:37:772 LOGGER_KERNEL/(7597:7597): Arranca el planificador
+[INFO] 00:52:37:772 LOGGER_KERNEL/(7597:7597): La cola está vacia, agregamos el proceso a la cola
+[INFO] 00:52:37:772 LOGGER_KERNEL/(7597:7597): LLegó el siguiente proceso: 0 0
+[INFO] 00:52:37:772 LOGGER_KERNEL/(7597:7597): Enviando solicitud a la memoria...
+[INFO] 00:52:42:076 LOGGER_KERNEL/(7597:7597): Me llego el mensaje: si
+[INFO] 00:52:42:076 LOGGER_KERNEL/(7597:7597): Enviamos este proceso a READY
+[INFO] 00:52:42:076 LOGGER_KERNEL/(7597:7597): LLego el proceso a READY con PID: 0 PC: 0
+[INFO] 00:52:42:076 LOGGER_KERNEL/(7597:7597): SERVER: Conexión con el CPU DISPATCH
+[INFO] 00:53:24:258 LOGGER_KERNEL/(8388:8388): El planificador de largo plazo está frenado
+
+[INFO] 00:53:24:261 LOGGER_KERNEL/(8388:8388): Presione ENTER para iniciar
+[INFO] 00:55:31:498 LOGGER_KERNEL/(8388:8388): Conectado a memoria
+[INFO] 00:55:31:499 LOGGER_KERNEL/(8388:8388): Arranca el planificador
+[INFO] 00:55:31:501 LOGGER_KERNEL/(8388:8388): La cola está vacia, agregamos el proceso a la cola
+[INFO] 00:55:31:501 LOGGER_KERNEL/(8388:8388): LLegó el siguiente proceso: 0 0
+[INFO] 00:55:31:501 LOGGER_KERNEL/(8388:8388): Enviando solicitud a la memoria...
+[INFO] 00:55:37:827 LOGGER_KERNEL/(8388:8388): Me llego el mensaje: si
+[INFO] 00:55:37:827 LOGGER_KERNEL/(8388:8388): Enviamos este proceso a READY
+[INFO] 00:55:37:827 LOGGER_KERNEL/(8388:8388): LLego el proceso a READY con PID: 0 PC: 0
+[INFO] 00:55:37:831 LOGGER_KERNEL/(8388:8388): SERVER: Conexión con el CPU DISPATCH
+[INFO] 00:55:37:875 LOGGER_KERNEL/(8388:9123): Esperando nuevo cliente en socket 6...
+[INFO] 00:55:37:876 LOGGER_KERNEL/(8388:9123): Se conecto un cliente: NUEVA CONEXIÓN!
+[INFO] 00:55:37:882 LOGGER_KERNEL/(8388:9123): Esperando nuevo cliente en socket 6...
+[INFO] 00:55:37:882 LOGGER_KERNEL/(8388:9124): Atendiendo conexión - Dispatch FD: 7, Interrupt FD: -1
+[INFO] 00:55:37:883 KERNEL_LOG/(8388:9124): Nombre recibido: CPU_1
+[INFO] 00:55:37:887 KERNEL_LOG/(8388:9124): Mensaje recibido: RQ - conectando CPU a Dispatch
+[INFO] 00:55:37:902 KERNEL_LOG/(8388:9124): -- Fin Consulta - Mato hilo --
+[INFO] 01:23:16:524 LOGGER_KERNEL/(4258:4258): El planificador de largo plazo está frenado
+
+[INFO] 01:23:16:526 LOGGER_KERNEL/(4258:4258): Presione ENTER para iniciar
+[INFO] 01:39:38:407 LOGGER_KERNEL/(5354:5354): El planificador de largo plazo está frenado
+
+[INFO] 01:39:38:409 LOGGER_KERNEL/(5354:5354): Presione ENTER para iniciar
+[INFO] 01:58:32:098 LOGGER_KERNEL/(6715:6715): El planificador de largo plazo está frenado
+
+[INFO] 01:58:32:099 LOGGER_KERNEL/(6715:6715): Presione ENTER para iniciar
+[INFO] 22:30:44:571 LOGGER_KERNEL/(2387:2387): El planificador de largo plazo está frenado
+
+[INFO] 22:30:44:573 LOGGER_KERNEL/(2387:2387): Presione ENTER para iniciar
+[INFO] 22:31:16:285 LOGGER_KERNEL/(2729:2729): El planificador de largo plazo está frenado
+
+[INFO] 22:31:16:286 LOGGER_KERNEL/(2729:2729): Presione ENTER para iniciar
+[INFO] 17:26:55:540 LOGGER_KERNEL/(3028:3028): El planificador de largo plazo está frenado
+
+[INFO] 17:26:55:542 LOGGER_KERNEL/(3028:3028): Presione ENTER para iniciar
+[INFO] 17:27:26:412 LOGGER_KERNEL/(3028:3028): Conectado a memoria
+[INFO] 17:27:26:413 LOGGER_KERNEL/(3028:3028): Arranca el planificador
+[INFO] 17:27:26:413 LOGGER_KERNEL/(3028:3028): La cola está vacia, agregamos el proceso a la cola
+[INFO] 17:27:26:413 LOGGER_KERNEL/(3028:3028): LLegó el siguiente proceso: 0 0
+[INFO] 17:27:26:413 LOGGER_KERNEL/(3028:3028): Enviando solicitud a la memoria...
+[INFO] 17:27:30:407 LOGGER_KERNEL/(3028:3028): Me llego el mensaje: si
+[INFO] 17:27:30:407 LOGGER_KERNEL/(3028:3028): Enviamos este proceso a READY
+[INFO] 17:27:30:407 LOGGER_KERNEL/(3028:3028): LLego el proceso a READY con PID: 0 PC: 0
+[INFO] 17:27:30:407 LOGGER_KERNEL/(3028:3028): SERVER: Conexión con el CPU DISPATCH
+[INFO] 17:27:30:441 LOGGER_KERNEL/(3028:3434): Esperando nuevo cliente en socket 6...
+[INFO] 18:01:00:557 LOGGER_KERNEL/(3197:3197): El planificador de largo plazo está frenado
+
+[INFO] 18:01:00:558 LOGGER_KERNEL/(3197:3197): Presione ENTER para iniciar
